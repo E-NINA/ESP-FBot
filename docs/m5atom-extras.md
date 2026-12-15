@@ -149,3 +149,5 @@ Since I have a M5 ATOM Light, here is the [configuration I use](https://github.c
 - When the AC inverter is active, the color of the light will show state of change (Green over 30%, Yellow over 15%, Red at 15% or under).
 
 This seems a resonable configuration and you it's pretty easy to change it as you want.
+
+See also: [Auto Charge Cycle – battery-friendly charging automation](auto-charge-cycle.md)
